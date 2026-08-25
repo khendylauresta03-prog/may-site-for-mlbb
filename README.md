@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>KHENDY CURT | Mobile Legends</title>
+    <title>KHEN CURT MLBB ROLE  | Mobile Legends</title>
 
     <style>
         * {
